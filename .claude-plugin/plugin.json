@@ -1,0 +1,11 @@
+{
+  "name": "life-system-setup",
+  "description": "Set up a personal life operating system for tracking work, personal, and home tasks across Claude Code sessions. Uses markdown files and git for persistence.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Jiquan Ngiam"
+  },
+  "homepage": "https://github.com/jngiam/life-system-setup",
+  "repository": "https://github.com/jngiam/life-system-setup",
+  "license": "MIT"
+}
