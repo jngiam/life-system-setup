@@ -1,0 +1,19 @@
+{
+  "name": "life-system-setup",
+  "owner": {
+    "name": "Jiquan Ngiam",
+    "email": "jngiam@gmail.com"
+  },
+  "metadata": {
+    "description": "Personal life operating system setup for Claude Code",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "life-system-setup",
+      "source": "./",
+      "description": "Set up a personal life operating system for tracking work, personal, and home tasks across Claude Code sessions",
+      "version": "1.0.0"
+    }
+  ]
+}
